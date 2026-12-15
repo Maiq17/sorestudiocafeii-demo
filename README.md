@@ -8,7 +8,7 @@ Run `npm start` with Node.js and PHP installed. Open http://127.0.0.1:8080 and r
 
 ## Cloudflare Pages
 
-Connect this repository to Pages and use these build settings.
+Cloudflare Pages automatically publishes pushes to `main` at [sorestudiocafeii-demo.pages.dev](https://sorestudiocafeii-demo.pages.dev/).
 
 | Setting | Value |
 | --- | --- |
