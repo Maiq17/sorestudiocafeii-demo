@@ -1,0 +1,7 @@
+{
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "npm run build && php -S 127.0.0.1:8080 -t dist"
+  }
+}

@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="en-MY">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SORE Studio Café — Local flavours. Familiar feelings. | Portfolio Demo</title>
+<meta name="description" content="Explore SORE Studio Café, a fictional Malaysian café concept in Kulim, Kedah. Discover kopi susu, kaya toast and contemporary local flavours.">
+<meta property="og:title" content="SORE Studio Café | Local flavours. Familiar feelings.">
+<meta property="og:description" content="A fictional café in Kulim, Kedah. A portfolio exploration of contemporary Malaysian café culture.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="assets/kopi-susu.webp">
+<meta property="og:image:alt" content="SORE iced kopi susu in afternoon sunlight">
+<link rel="icon" href="favicon.svg">
+<link rel="preload" as="font" href="fonts/eb-garamond.woff2" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="styles.css">
+<script defer src="site.js"></script>
+</head>
+<body id="home">
+<a class="skip" href="#main">Skip to content</a>
+<header>
+  {{logo}}
+  <button class="toggle" aria-expanded="false" aria-controls="navigation" aria-label="Toggle navigation"><span></span></button>
+  <nav id="navigation" aria-label="Main">{{links}}</nav>
+  <a class="btn primary arrow" href="#visit">Come Visit Us</a>
+</header>
+<main id="main">
+<svg width="0" height="0" aria-hidden="true"><defs>
+  <clipPath id="wave" clipPathUnits="objectBoundingBox"><path d="M.002 0C0 .28 .14 .27 .108 .59Q.102 .69 .02 .97C.25 .945 .39 1.06 .62 .948Q.81 .85 1 .87V0Z"/></clipPath>
+  <clipPath id="mobilewave" clipPathUnits="objectBoundingBox"><path d="M0 .08C.3 -.08 .56 .22 1 0V.88C.65 1.16 .34 .79 0 .96Z"/></clipPath>
+</defs></svg>
+<section class="hero">
+  <div class="visual">
+    <img src="assets/kopi-susu.webp" srcset="assets/kopi-susu-small.webp 800w, assets/kopi-susu.webp 1402w" sizes="(max-width:760px) 100vw, 50vw" fetchpriority="high" alt="Milk swirling into iced kopi in a SORE glass on a wooden café table">
+    <svg class="stamp" viewBox="0 0 120 120" aria-hidden="true">
+      <defs><path id="circle" d="M 60,60 m -43,0 a 43,43 0 1,1 86,0 a 43,43 0 1,1 -86,0"/></defs>
+      <circle cx="60" cy="60" r="57"/>
+      <text><textPath href="#circle" startOffset="25%">GOOD COFFEE</textPath></text>
+      <text><textPath href="#circle" startOffset="75%">GOOD COMPANY</textPath></text>
+      <path d="M13 57v7m-3-3h6m90-4v7m-3-3h6M40 53Q59 59 77 53Q76 79 60 79T40 53Q60 47 77 53M77 56C94 49 87 70 74 69M39 79Q60 85 80 78M54 46C46 38 59 38 53 30M64 46C57 39 71 37 64 28"/>
+    </svg>
+  </div>
+  <div class="intro">
+    <svg class="label" viewBox="0 0 290 52" role="img" aria-label="A little cafe with a lot of heart.">
+      <path id="arc" d="M2 43Q110 21 190 20T286 42" fill="none"/>
+      <text><textPath href="#arc" textLength="281">A LITTLE CAFE WITH A LOT OF HEART.</textPath></text>
+    </svg>
+    <svg class="spark" viewBox="0 0 55 56" aria-hidden="true"><path d="M26 3 29 52M5 32 49 21M12 9 44 44M13 46 42 8"/></svg>
+    <h1>Local flavours.<br>Familiar feelings.</h1>
+    <p>Good coffee, familiar flavours and little moments worth slowing down for. Welcome to SORE, your contemporary corner for good food and good company.</p>
+    <div class="actions"><a href="#menu" class="btn primary arrow">Explore Our Menu</a><a href="#story" class="btn">Discover SORE</a></div>
+    <img class="bloom" src="assets/bloom.webp" alt="">
+  </div>
+  <div class="checks"></div>
+</section>
+<section id="story" class="story split">
+  <img class="leaf" src="assets/monstera.webp" alt="">
+  <figure class="print">
+    <img src="assets/studio.webp" alt="Sunlight falling across timber tables and rattan chairs inside SORE" loading="lazy">
+    <img class="hibiscus" src="assets/hibiscus.webp" alt="" loading="lazy">
+  </figure>
+  <div>
+    <div class="eyebrow">Our little story</div>
+    <h2>Rooted in culture.<br>Made for today.</h2>
+    <p>At SORE, we celebrate the little things that make cafe culture special. Familiar flavours, comforting conversations and a good cup of coffee. Inspired by the warmth of Malaysian food culture, we bring a fresh perspective to the everyday cafe experience.</p>
+    <a class="btn arrow" href="#experience">A Little More About Us</a>
+  </div>
+  <img class="palms" src="assets/palms.webp" alt="" loading="lazy">
+</section>
+<section id="menu" class="block center">
+  <div class="eyebrow">A taste of SORE</div>
+  <h2>Familiar favourites.<br>A little something new.</h2>
+  <div class="filters" role="group" aria-label="Menu categories">{{filters}}</div>
+  <div class="trio" id="dishes">{{dishes}}</div>
+  <p class="note">Good things are always worth sharing.</p>
+  <small>Sample menu · Fictional items and prices</small>
+</section>
+<section id="experience" class="block green">
+  <div class="eyebrow">More than just a cafe</div>
+  <h2>A space for good moments.</h2>
+  <div class="trio">{{features}}</div>
+</section>
+<section class="culture center">
+  <figure>
+    <svg viewBox="0 0 160 145" aria-hidden="true">
+      <ellipse cx="77" cy="116" rx="66" ry="18" fill="#d9ad60"/>
+      <path fill="#fff4df" d="M105 44C154 28 143 98 103 95L105 85C128 86 138 44 105 54ZM34 36L45 113Q76 127 103 113L112 36Z"/>
+      <path fill="#995333" d="M37 49Q68 62 110 49L102 100Q75 114 43 100Z"/>
+      <ellipse fill="#44342b" cx="73" cy="48" rx="36" ry="7"/>
+      <ellipse cx="73" cy="36" rx="39" ry="8"/>
+      <path stroke="#fff4df" d="M48 60L53 96M57 62L61 98M95 61L91 98M85 64L83 99"/>
+      <path d="M64 25Q57 19 64 14T64 4M78 24Q71 18 78 12"/>
+    </svg>
+    <figcaption>Kopi in a glass, just like dulu.</figcaption>
+  </figure>
+  <div><div class="eyebrow">Inspired by the everyday</div><h2>The little things<br>that feel like home.</h2></div>
+  <figure>
+    <svg viewBox="0 0 160 145" aria-hidden="true">
+      <ellipse cx="80" cy="105" rx="75" ry="26" fill="#fff4df"/>
+      <path fill="#d9ad60" d="M21 75L80 47L140 70V94L76 119L21 99Z"/>
+      <path stroke="#52634d" stroke-width="6" d="M24 87L76 106L137 82"/>
+      <path fill="#ffdf9b" d="M20 74L77 47L141 70L76 95Z"/>
+      <path fill="#d9ad60" d="M27 49L88 28L135 49V71L74 90L27 70Z"/>
+      <path stroke="#52634d" stroke-width="6" d="M30 60L74 79L132 61"/>
+      <path fill="#ffdf9b" d="M27 49L87 26L135 49L74 68Z"/>
+      <path d="M51 49L89 35M62 53L99 40M74 57L110 45M74 68V89M76 96V117"/>
+    </svg>
+    <figcaption>Kaya, cold butter and a little crunch.</figcaption>
+  </figure>
+</section>
+<section id="gallery" class="block">
+  <div class="eyebrow">A glimpse of SORE</div>
+  <h2>Good spaces.<br>Good taste.<br>Good memories.</h2>
+  <div class="mosaic">{{photos}}</div>
+</section>
+<section id="visit" class="split block">
+  <div><div class="eyebrow">Drop by sometime</div>
+    <h2>There's always room for one more.</h2>
+    <p>Good coffee tastes even better when shared. Come spend a little time with us.</p>
+    <p><strong>Portfolio demo</strong> · SORE is a fictional café. The location and contact details are placeholders.</p>
+  </div>
+  <div class="contact">
+    <h3>SORE Studio Café</h3>Kulim, Kedah · Malaysia
+    <dl>{{details}}</dl>
+    {{whatsapp}}
+  </div>
+</section>
+</main>
+<footer class="green">
+  <div>{{logo}}<p>Local flavours. Familiar feelings.</p></div>
+  <nav aria-label="Footer">{{links}}</nav>
+  <div class="socials">{{socials}}</div>
+  <div class="credits"><span>© 2026 SORE Studio Café. Portfolio Demo.</span>Made with a little local love.</div>
+</footer>
+<dialog aria-label="Gallery photo"><button aria-label="Close photo" autofocus>×</button><img alt=""><p></p></dialog>
+</body></html>
